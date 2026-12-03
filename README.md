@@ -44,3 +44,13 @@ This project helped strengthen my SQL skills, understand relational datasets, an
 ## 📊 Project Dashboard
 
 ![Customer Purchasing Behavior & Product Performance Analysis](23_full_dashboard.png)
+## 🔎 Key Findings
+
+1. **Product Categories:** The dataset contains 21 unique departments.
+2. **Customer Activity:** Approximately 29K unique users placed orders.
+3. **Reordering Behaviour:** The average time between orders was 11.08 days.
+4. **Order Size:** Customers purchased an average of 10.47 products per order.
+5. **Popular Products:** Banana was the most ordered product, with 651 orders.
+6. **Product Reorders:** Approximately 4K products were reordered more than once.
+7. **Shopping Patterns:** Order activity was highest during daytime hours, particularly around 10 AM–4 PM.
+8. **Department Analysis:** Personal care had the highest product count in the department-and-aisle dashboard.
