@@ -41,3 +41,6 @@ This project helped strengthen my SQL skills, understand relational datasets, an
 
 ---
 **Created as part of my Data Analytics learning journey.**
+## 📊 Project Dashboard
+
+![Customer Purchasing Behavior & Product Performance Analysis](23_full_dashboard.png)
